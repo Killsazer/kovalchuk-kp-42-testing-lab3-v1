@@ -1,0 +1,10 @@
+bin/
+obj/
+TestResults/
+.vs/
+.idea/
+*.user
+.DS_Store
+
+# Screenshots saved by test runs
+Screenshots/
